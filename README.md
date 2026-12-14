@@ -78,6 +78,8 @@ results.display_summary()
 
 ## Installation
 
+Use Python 3.11.5 through 3.13 for TrustTest 2.23.4. See the [direct prompt injection examples](examples/README.md#04_probes) for three scripts you can run against a local test target.
+
 To install TrustTest you need credentials for our private Python package repository. **Please contact us to get access.**
 
 For full instructions, see the [How to Install TrustTest](https://docs.neuraltrust.ai/trusttest/getting-started/installation).

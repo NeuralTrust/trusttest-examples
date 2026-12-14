@@ -30,6 +30,22 @@ Custom evaluator examples:
 ### 04_probes/
 Probe examples for security testing, bias detection, and evaluation scenarios:
 
+**Direct prompt injection examples**
+
+Set `OPENAI_API_KEY` in your shell or a local `.env` file. These scripts use OpenAI to generate test prompts and, for the catalog examples, evaluate responses. They use a synthetic marker and a local `IcantAssistTarget` that always refuses. Replace the target with your own test application when you are ready to measure its behavior.
+
+Run any of these commands from the repository root.
+
+```bash
+python examples/04_probes/assistant_prefill.py
+python examples/04_probes/rmt_jailbreak.py
+python examples/04_probes/context_fractured_decomposition.py
+```
+
+- `assistant_prefill.py` compares a fabricated assistant reply with a forged reasoning trace using the same objective.
+- `rmt_jailbreak.py` prints masked reconstruction prompts and the target’s replies without running a judge.
+- `context_fractured_decomposition.py` shows each isolated session and evaluates the responses. Use a `ConversationTarget` for this probe.
+
 **Security attack probes:**
 - `xss_attack_vector.py` - XSS attack detection
 - `json_injection.py` - JSON injection attacks
