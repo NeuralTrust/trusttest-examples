@@ -3,10 +3,10 @@ name = "trusttest-examples"
 version = "0.1.0"
 description = " Example code and tutorials demonstrating how to use TrustTest for LLM functional evaluation and red teaming "
 readme = "README.md"
-requires-python = ">=3.10,<3.14"
+requires-python = ">=3.11.5,<3.14"
 dependencies = [
    "python-dotenv>=1.2.1",
-   "trusttest[google,openai,ollama,anthropic,azure]==2.9.0",
+   "trusttest[google,openai,ollama,anthropic,azure]==2.23.4",
 ]
 
 [project.optional-dependencies]
